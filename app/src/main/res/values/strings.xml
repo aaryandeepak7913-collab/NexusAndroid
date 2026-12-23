@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Nexus OS</string>
+    <string name="a11y_desc">Lets Nexus OS lock the screen with a double tap and open Recents. Nothing is read or recorded.</string>
+</resources>
